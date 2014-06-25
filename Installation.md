@@ -64,7 +64,7 @@ Otherwise you can use cmake to generate project files for the IDE you are using 
 # Using OpenJPEG
 To use openjpeg exported cmake file, simply create your application doing:
 
-$ cat CMakeLists.txt
+    $ cat CMakeLists.txt
     find_package(OpenJPEG REQUIRED)
     include_directories(${OPENJPEG_INCLUDE_DIRS})
     add_executable(myapp myapp.c)
