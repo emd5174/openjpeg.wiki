@@ -334,12 +334,12 @@ numcomps is the number of expected components in the codestream (search of first
 
 Open Source:
 
+* http://www.ece.uvic.ca/~frodo/jasper/
 * http://sourceforge.net/projects/kipa/
 * http://cuj2k.sourceforge.net/
-* http://www.cse.cuhk.edu.hk/~ttwong/demo/dwtgpu/dwtgpu.html
-* http://software.intel.com/en-us/articles/performance-tools-for-software-developers-application-notes-intel-ipp-jpeg2000-and-jasper-in-ksquirrel/
-* http://pirlwww.lpl.arizona.edu/software/PIRL_Java_Packages.shtml
+* https://code.google.com/p/gpudwt/
 * http://www.sitola.cz/wordpress/projects/multimedia-distribution-and-processing/gpu-acceleration-of-jpeg2000/en/
+* http://pirlwww.lpl.arizona.edu/software/PIRL_Java_Packages.shtml
 
 PIRL contains an excellent JP2_info cmd line tool
 
