@@ -19,35 +19,43 @@ Binaries are located in the 'bin' directory.
 
 Main available cmake flags:
 
-To specify the install path: '-DCMAKE_INSTALL_PREFIX=/path'
-To build the shared libraries and links the executables against it: '-DBUILD_SHARED_LIBS:bool=on' (default: 'ON')
+* To specify the install path: '-DCMAKE_INSTALL_PREFIX=/path'
+* To build the shared libraries and links the executables against it: '-DBUILD_SHARED_LIBS:bool=on' (default: 'ON')
+
 Note: when using this option, static libraries are not built and executables are dynamically linked.
-To build the CODEC executables: '-DBUILD_CODEC:bool=on' (default: 'ON')
-To build the MJ2 executables: '-DBUILD_MJ2:bool=on' (default: 'OFF')
-To build the JPWL executables and JPWL library: '-DBUILD_JPWL:bool=on' (default: 'OFF')
-To build the JPIP client (java compiler recommended) library and executables: '-DBUILD_JPIP:bool=on' (default: 'OFF')
-To build the JPIP server (need fcgi) library and executables: '-DBUILD_JPIP_SERVER:bool=on' (default: 'OFF')
-To enable testing (and automatic result upload to http://my.cdash.org/index.php?project=OPENJPEG):
-    cmake . -DBUILD_TESTING:BOOL=ON -DOPJ_DATA_ROOT:PATH='path/to/the/data/directory' -      DBUILDNAME:STRING='name_of_the_build'
-    make
-    make Experimental
+
+* To build the CODEC executables: '-DBUILD_CODEC:bool=on' (default: 'ON')
+* To build the MJ2 executables: '-DBUILD_MJ2:bool=on' (default: 'OFF')
+* To build the JPWL executables and JPWL library: '-DBUILD_JPWL:bool=on' (default: 'OFF')
+* To build the JPIP client (java compiler recommended) library and executables: '-DBUILD_JPIP:bool=on' (default: 'OFF')
+* To build the JPIP server (need fcgi) library and executables: '-DBUILD_JPIP_SERVER:bool=on' (default: 'OFF')
+* To enable testing (and automatic result upload to http://my.cdash.org/index.php?project=OPENJPEG):
+
+>      cmake . -DBUILD_TESTING:BOOL=ON -DOPJ_DATA_ROOT:PATH='path/to/the/data/directory' -  
+>      DBUILDNAME:STRING='name_of_the_build'
+>      make
+>      make Experimental
+
 Note : JPEG2000 test files are available with
 
-svn checkout http://openjpeg.googlecode.com/svn/data
+    svn checkout http://openjpeg.googlecode.com/svn/data
+
 If '-DOPJ_DATA_ROOT:PATH' option is omitted, test files will be automatically searched in '${CMAKE_SOURCE_DIR}/../data', corresponding to the location of the data directory when compiling from the trunk (and assuming the data directory has been checked out of course).
 
 Note 2 : to execute the encoding test suite, kakadu binaries are needed to decode encoded image and compare it to the baseline. Kakadu binaries are freely available for non-commercial purposes at http://www.kakadusoftware.com. kdu_expand will need to be in your PATH for cmake to find it.
 
 Note 3 : OpenJPEG can be build with BUILD_THIRDPARTY:BOOL=ON, in which case you need to install some system libraries. On a Debian-like system you can simply do:
 
-sudo apt-get install liblcms2-dev  libtiff-dev libpng-dev libz-dev
-Using ctest script to perform dashboard submission
+    sudo apt-get install liblcms2-dev  libtiff-dev libpng-dev libz-dev
+## Using ctest script to perform dashboard submission
 You can used ctest command to build the openjepg lib and submit to the dashboard.
 
-ctest -S mymachine_openjpeg.cmake -V
+    ctest -S mymachine_openjpeg.cmake -V
+
 Openjpeg ctest scripts are available with
 
-svn checkout http://openjpeg.googlecode.com/svn/dev-utils
+    svn checkout http://openjpeg.googlecode.com/svn/dev-utils
+
 However you need to specify some variables inside the script, so explore the mymachine_openjpeg.cmake file and read the comments. Other files expose the way to perform a nightly submission with different platforms and can provide some tips to create a specific script.
 
 # MACOSX
