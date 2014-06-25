@@ -333,18 +333,18 @@ numcomps is the number of expected components in the codestream (search of first
 
 Open Source:
 
-http://sourceforge.net/projects/kipa/
-http://cuj2k.sourceforge.net/
-http://www.cse.cuhk.edu.hk/~ttwong/demo/dwtgpu/dwtgpu.html
-http://software.intel.com/en-us/articles/performance-tools-for-software-developers-application-notes-intel-ipp-jpeg2000-and-jasper-in-ksquirrel/
-http://pirlwww.lpl.arizona.edu/software/PIRL_Java_Packages.shtml
-http://homepage.mac.com/tmattox/publications/JP2K_OpenCL_full_DistA.pdf
-http://www.sitola.cz/wordpress/projects/multimedia-distribution-and-processing/gpu-acceleration-of-jpeg2000/en/
+* http://sourceforge.net/projects/kipa/
+* http://cuj2k.sourceforge.net/
+* http://www.cse.cuhk.edu.hk/~ttwong/demo/dwtgpu/dwtgpu.html
+* http://software.intel.com/en-us/articles/performance-tools-for-software-developers-application-notes-intel-ipp-jpeg2000-and-jasper-in-ksquirrel/
+* http://pirlwww.lpl.arizona.edu/software/PIRL_Java_Packages.shtml
+* http://homepage.mac.com/tmattox/publications/JP2K_OpenCL_full_DistA.pdf
+* http://www.sitola.cz/wordpress/projects/multimedia-distribution-and-processing/gpu-acceleration-of-jpeg2000/en/
 
 PIRL contains an excellent JP2_info cmd line tool
 
 Other:
 
-http://www.kakadusoftware.com
-http://extras.springer.com/2002/978-0-7923-7519-7/ (kakadu 2.2.3 + test images)
-http://dsplab.diei.unipg.it/software/c_quick_jpeg_2000_cqj2k
+* http://www.kakadusoftware.com
+* http://extras.springer.com/2002/978-0-7923-7519-7/ (kakadu 2.2.3 + test images)
+* http://dsplab.diei.unipg.it/software/c_quick_jpeg_2000_cqj2k
