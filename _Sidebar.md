@@ -1,1 +1,0 @@
-https://github.com/OpenJPEG/openjpeg/wiki/Documentation#opj_compress
