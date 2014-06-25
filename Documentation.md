@@ -148,7 +148,8 @@ The index structure is the following
     }
     <max disto on the whole image>
     <total disto on the whole image>
-   -ROI c=<component index>,U=<upshifting value>
+
+`   -ROI c=<component index>,U=<upshifting value>`
 
 Quantization indices upshifted for a component. Warning: This option does not implement the usual ROI (Region of Interest). It should be understood as a "Component of Interest". It offers the possibility to upshift the value of a component during quantization step. The value after c= is the component number [0, 1, 2, ...] and the value after U= is the value of upshifting. U must be in the range [0, 37].
 
