@@ -218,11 +218,11 @@ Following option is available only if the library has been compiled with the jpw
 Adoption of JPWL (Part 11) capabilities. This option offers the possibility to work with the JPEG2000 for Wireless LANs (JPWL) extension, which is defined in Part 11 of the standard. The following parameters, separated by commas, can be written and repeated in any order:
 
 * h selects the header error protection (EPB): type can be
-** 0=none
-** 1,absent=predefined
-** 16=CRC-16
-** 32=CRC-32
-** 37-128=RS
+   * 0=none
+   * 1,absent=predefined
+   * 16=CRC-16
+   * 32=CRC-32
+   * 37-128=RS
 
 if tile is absent, it applies to main and tile headers; if tile is present, it applies from that tile onwards, up to the next h <tile> spec, or to the last tile in the codestream (max. 16 specs)
 p selects the packet error protection (EEP/UEP with EPBs) to be applied to raw data: type can be
@@ -236,22 +236,22 @@ p selects the packet error protection (EEP/UEP with EPBs) to be applied to raw d
 if tile:pack is absent, it starts from tile 0, packet 0; if tile:pack is present, it applies from that tile and that packet onwards, up to the next packet spec or to the last packet in the last tile in the codestream (max. 16 specs)
 
 * s enables sensitivity data insertion (ESD): method can be
-** -1=NO ESD
-** 0=RELATIVE ERROR
-** 1=MSE
-** 2=MSE REDUCTION
-** 3=PSNR
-** 4=PSNR INCREMENT
-** 5=MAXERR
-** 6=TSE
-** 7=RESERVED
+   * -1=NO ESD
+   * 0=RELATIVE ERROR
+   * 1=MSE
+   * 2=MSE REDUCTION
+   * 3=PSNR
+   * 4=PSNR INCREMENT
+   * 5=MAXERR
+   * 6=TSE
+   * 7=RESERVED
 
 if tile is absent, it applies to main header only; if tile is present, it applies from that tile onwards, up to the next s<tile> spec, or to the last tile in the codestream (max. 16 specs)
 
 * g determines the addressing mode: range can be
-** 0=PACKET
-** 1=BYTE RANGE
-** 2=PACKET RANGE
+   * 0=PACKET
+   * 1=BYTE RANGE
+   * 2=PACKET RANGE
 * a determines the size of data addressing: addr can be 2/4 bytes (small/large codestreams). If not set, auto-mode
 * z determines the size of sensitivity values: size can be 1/2 bytes, for the transformed pseudo-floating point value
 
