@@ -2,19 +2,19 @@
 ## Using cmake (see www.cmake.org)
 Type:
 
-cmake .
-make
+    cmake .
+    make
 If you are root:
 
-make install
-make clean
+    make install
+    make clean
 else:
 
-sudo make install
-make clean
+    sudo make install
+    make clean
 To build doc (requires 'doxygen' to be found on your system): (this will create an html directory in TOP_LEVEL/doc)
 
-make doc
+    make doc
 Binaries are located in the 'bin' directory.
 
 Main available cmake flags:
@@ -28,9 +28,9 @@ To build the JPWL executables and JPWL library: '-DBUILD_JPWL:bool=on' (default:
 To build the JPIP client (java compiler recommended) library and executables: '-DBUILD_JPIP:bool=on' (default: 'OFF')
 To build the JPIP server (need fcgi) library and executables: '-DBUILD_JPIP_SERVER:bool=on' (default: 'OFF')
 To enable testing (and automatic result upload to http://my.cdash.org/index.php?project=OPENJPEG):
-cmake . -DBUILD_TESTING:BOOL=ON -DOPJ_DATA_ROOT:PATH='path/to/the/data/directory' -DBUILDNAME:STRING='name_of_the_build'
-make
-make Experimental
+    cmake . -DBUILD_TESTING:BOOL=ON -DOPJ_DATA_ROOT:PATH='path/to/the/data/directory' -      DBUILDNAME:STRING='name_of_the_build'
+    make
+    make Experimental
 Note : JPEG2000 test files are available with
 
 svn checkout http://openjpeg.googlecode.com/svn/data
@@ -55,8 +55,8 @@ The same building procedures as above (autotools and cmake) work for MACOSX. The
 
 If it does not work, try adding the following flag to the cmake command :
 
--DCMAKE_OSX_ARCHITECTURES:STRING=i386
-WINDOWS
+    -DCMAKE_OSX_ARCHITECTURES:STRING=i386
+# WINDOWS
 If you're using cygwin or MinGW+MSYS, the same procedures as for Unix can be used.
 
 Otherwise you can use cmake to generate project files for the IDE you are using (VC2010, etc). Type 'cmake --help' for available generators on your platform.
@@ -65,7 +65,7 @@ Otherwise you can use cmake to generate project files for the IDE you are using 
 To use openjpeg exported cmake file, simply create your application doing:
 
 $ cat CMakeLists.txt
-find_package(OpenJPEG REQUIRED)
-include_directories(${OPENJPEG_INCLUDE_DIRS})
-add_executable(myapp myapp.c)
-target_link_libraries(myapp ${OPENJPEG_LIBRARIES})
+    find_package(OpenJPEG REQUIRED)
+    include_directories(${OPENJPEG_INCLUDE_DIRS})
+    add_executable(myapp myapp.c)
+    target_link_libraries(myapp ${OPENJPEG_LIBRARIES})
