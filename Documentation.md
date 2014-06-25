@@ -340,6 +340,7 @@ http://software.intel.com/en-us/articles/performance-tools-for-software-develope
 http://pirlwww.lpl.arizona.edu/software/PIRL_Java_Packages.shtml
 http://homepage.mac.com/tmattox/publications/JP2K_OpenCL_full_DistA.pdf
 http://www.sitola.cz/wordpress/projects/multimedia-distribution-and-processing/gpu-acceleration-of-jpeg2000/en/
+
 PIRL contains an excellent JP2_info cmd line tool
 
 Other:
