@@ -39,7 +39,7 @@ Code-block size. The dimension must respect the constraint defined in the JPEG-2
 
 `  -c [<prec width>,<prec height>],[<prec width>,<prec height>],...`
 
-Precinct size. Values specified must be power of 2. Multiple records may be supplied, in which case the first record refers to the highest resolution level and subsequent records to lower resolution levels. The last specified record is right-shifted for each remaining lower resolution levels. Default: 215x215 at each resolution.
+Precinct size. Values specified must be power of 2. Multiple records may be supplied, in which case the first record refers to the highest resolution level and subsequent records to lower resolution levels. The last specified record is right-shifted for each remaining lower resolution levels. Default: 2<sup>15</sup>x2<sup>15</sup> at each resolution.
 
 `  -t <tile width>,<tile height>`
 
